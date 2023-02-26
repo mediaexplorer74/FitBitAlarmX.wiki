@@ -1,5 +1,3 @@
-# New FitBitAlarmX -related tech. moments
-
 ## Disabled components
 
 I cannot find all DevExpress packages (Nuget / MS Storage can't help me, so strange...):
