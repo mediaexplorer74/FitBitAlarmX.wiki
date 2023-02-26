@@ -2,7 +2,7 @@
 
 ## Disabled components
 
-I cannot find all DevExpress packages:
+I cannot find all DevExpress packages (Nuget / MS Storage can't help me, so strange...):
 
     <PackageReference Include="DevExpress.XamarinForms.Charts" Version="22.1.6" />
 
