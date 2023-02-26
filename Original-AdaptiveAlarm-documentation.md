@@ -1,6 +1,4 @@
-# Original AdaptiveAlarm documentation
-
-URL: https://sites.google.com/gcloud.utah.edu/adaptivealarm/user-guide?authuser=0
+Source / URL: https://sites.google.com/gcloud.utah.edu/adaptivealarm/user-guide?authuser=0
 
 ## Main Screen
 Upon opening the app you will be greeted by the main page. Here you can set the latest time you must wake up each day, enable / disable alarms for each day, and override the next day's wake up time.
